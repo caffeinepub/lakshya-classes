@@ -1,0 +1,106 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@font-face {
+  font-family: "Plus Jakarta Sans";
+  src: url("/assets/fonts/PlusJakartaSans.woff2") format("woff2");
+  font-weight: 300 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Figtree";
+  src: url("/assets/fonts/Figtree.woff2") format("woff2");
+  font-weight: 300 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@layer base {
+  :root {
+    --radius: 0.625rem;
+
+    /* Navy dark: #0B2F4A → oklch(0.26 0.075 240) */
+    --navy: 0.26 0.075 240;
+    /* Navy darker: #08263D → oklch(0.21 0.065 240) */
+    --navy-dark: 0.21 0.065 240;
+    /* Blue accent: #1E73BE → oklch(0.51 0.135 240) */
+    --blue-accent: 0.51 0.135 240;
+    /* Light blue: #D6E8FF → oklch(0.92 0.04 240) */
+    --light-blue: 0.92 0.04 240;
+    /* Near-white nav text: #D7E2EC → oklch(0.90 0.02 240) */
+    --nav-text: 0.9 0.02 240;
+    /* Muted nav: #C9D6E2 → oklch(0.86 0.025 240) */
+    --nav-muted: 0.86 0.025 240;
+
+    /* Background & surfaces */
+    --background: 1 0 0;
+    --foreground: 0.15 0.04 240;
+    --card: 1 0 0;
+    --card-foreground: 0.15 0.04 240;
+    --popover: 1 0 0;
+    --popover-foreground: 0.15 0.04 240;
+
+    /* Primary = navy */
+    --primary: 0.26 0.075 240;
+    --primary-foreground: 1 0 0;
+
+    /* Secondary = light blue */
+    --secondary: 0.92 0.04 240;
+    --secondary-foreground: 0.26 0.075 240;
+
+    --muted: 0.96 0.01 240;
+    --muted-foreground: 0.5 0.03 240;
+    --accent: 0.92 0.04 240;
+    --accent-foreground: 0.26 0.075 240;
+
+    --destructive: 0.577 0.245 27.325;
+    --destructive-foreground: 0.985 0 0;
+
+    --border: 0.9 0.02 240;
+    --input: 0.9 0.02 240;
+    --ring: 0.51 0.135 240;
+
+    --chart-1: 0.51 0.135 240;
+    --chart-2: 0.6 0.118 184;
+    --chart-3: 0.398 0.07 227;
+    --chart-4: 0.828 0.189 84;
+    --chart-5: 0.769 0.188 70;
+
+    --sidebar: 0.985 0 0;
+    --sidebar-foreground: 0.15 0.04 240;
+    --sidebar-primary: 0.26 0.075 240;
+    --sidebar-primary-foreground: 1 0 0;
+    --sidebar-accent: 0.92 0.04 240;
+    --sidebar-accent-foreground: 0.26 0.075 240;
+    --sidebar-border: 0.9 0.02 240;
+    --sidebar-ring: 0.51 0.135 240;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: "Figtree", "Plus Jakarta Sans", ui-sans-serif, system-ui,
+      sans-serif;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: "Plus Jakarta Sans", "Figtree", ui-sans-serif, system-ui,
+      sans-serif;
+    font-weight: 700;
+  }
+}
